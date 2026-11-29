@@ -22,3 +22,7 @@ Then visit http://localhost:8080
 ## Deploy
 
 This is a plain static site, so Cloudflare Pages, Netlify, or Vercel all work. The usual path is to push this repo to GitHub and import it in the host’s dashboard (publish directory: the repo root; no build command).
+
+## Live site
+
+https://mbbcp.github.io/honest-guys-site/
