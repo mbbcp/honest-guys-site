@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mbbcp.github.io/honest-guys-site/sitemap.xml

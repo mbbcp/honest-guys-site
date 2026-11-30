@@ -26,3 +26,9 @@ This is a plain static site, so Cloudflare Pages, Netlify, or Vercel all work. T
 ## Live site
 
 https://mbbcp.github.io/honest-guys-site/
+
+## SEO files
+
+- `robots.txt` and `sitemap.xml` — sitemap URL is https://mbbcp.github.io/honest-guys-site/sitemap.xml
+- `og-image.jpg` — 1200×630 share image
+- `404.html` — custom GitHub Pages 404
